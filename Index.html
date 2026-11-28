@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurante Pinguim | Jaru - RO</title>
+<meta name="description" content="Restaurante Pinguim em Jaru - RO: buffet livre no salão, marmitex tradicional e fitness, e eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="fundo" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<!-- ===== 1. CABEÇALHO FIXO + MENU HAMBÚRGUER ===== -->
+<header id="topo">
+  <div class="wrap nav">
+    <a href="#inicio" class="logo" aria-label="Restaurante Pinguim, início">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fdcff"/><stop offset="1" stop-color="#e3c27d"/></linearGradient></defs>
+        <circle cx="32" cy="32" r="30" fill="#0b1730" stroke="url(#lg)" stroke-width="2"/>
+        <ellipse cx="32" cy="36" rx="15" ry="19" fill="#050b17"/>
+        <ellipse cx="32" cy="40" rx="9" ry="14" fill="#e8eef8"/>
+        <circle cx="27" cy="27" r="2" fill="#fff"/><circle cx="37" cy="27" r="2" fill="#fff"/>
+        <path d="M29 31l3 4 3-4z" fill="#e3c27d"/>
+      </svg>
+      <span>Pinguim<small>Restaurante</small></span>
+    </a>
+    <nav id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#inicio" class="ativo">Início</a></li>
+        <li><a href="#modalidades">Modalidades</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#eventos">Eventos</a></li>
+        <li><a href="#contatos">Contatos</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-ouro btn-nav" data-reserva>Fazer Reserva</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- ===== 2. HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="neve" id="neve" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="rev">Seja bem-vindo ao <em>Pinguim.</em></h1>
+      <p class="rev" style="--i:1">Sirva-se à vontade no salão, leve sua marmitex ou comemore com a gente, aqui em Jaru.</p>
+      <div class="ctas rev" style="--i:2">
+        <button class="btn btn-ouro" data-reserva>Fazer Reserva</button>
+        <a class="btn btn-gelo" href="#modalidades">Ver modalidades</a>
+      </div>
+    </div>
+    <div class="pinguim" aria-hidden="true">
+      <div class="gelo-chao"></div>
+      <svg viewBox="0 0 300 360">
+        <defs>
+          <linearGradient id="corpo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2f5c"/><stop offset="1" stop-color="#050b17"/></linearGradient>
+          <linearGradient id="bico" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0d596"/><stop offset="1" stop-color="#b8924a"/></linearGradient>
+        </defs>
+        <ellipse cx="150" cy="190" rx="105" ry="140" fill="url(#corpo)" stroke="#8fdcff" stroke-opacity=".3"/>
+        <ellipse cx="150" cy="215" rx="68" ry="105" fill="#eef4fc"/>
+        <path d="M124 114 L150 150 L176 114 L150 124Z" fill="#050b17"/>
+        <path d="M130 118 L150 134 L170 118 L150 126Z" fill="#e3c27d"/>
+        <ellipse cx="118" cy="82" rx="14" ry="16" fill="#fff"/><ellipse cx="182" cy="82" rx="14" ry="16" fill="#fff"/>
+        <circle cx="120" cy="84" r="7" fill="#050b17"/><circle cx="180" cy="84" r="7" fill="#050b17"/>
+        <circle cx="122" cy="81" r="2.4" fill="#fff"/><circle cx="182" cy="81" r="2.4" fill="#fff"/>
+        <path d="M132 98 Q150 138 168 98 Q150 90 132 98Z" fill="url(#bico)"/>
+        <circle cx="150" cy="190" r="4" fill="#e3c27d"/><circle cx="150" cy="222" r="4" fill="#e3c27d"/><circle cx="150" cy="254" r="4" fill="#e3c27d"/>
+        <path d="M48 200 Q18 250 58 292 Q70 250 62 200Z" fill="#0b1730" stroke="#8fdcff" stroke-opacity=".3"/>
+        <path d="M252 200 Q282 250 242 292 Q230 250 238 200Z" fill="#0b1730" stroke="#8fdcff" stroke-opacity=".3"/>
+        <ellipse cx="112" cy="332" rx="30" ry="12" fill="url(#bico)"/><ellipse cx="188" cy="332" rx="30" ry="12" fill="url(#bico)"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. MODALIDADES E PREÇOS ===== -->
+<section id="modalidades">
+  <div class="wrap">
+    <h2 class="rev">Escolha como comer</h2>
+    <div class="modal-grid">
+      <article class="card vidro destaque rev" style="--i:0">
+        <div class="icone"><svg viewBox="0 0 48 48" fill="none" stroke="#e3c27d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="26" r="12"/><circle cx="24" cy="26" r="6"/><path d="M6 8v10c0 2 2 3 4 3v19M10 8v13M14 8v10c0 2-2 3-4 3M42 8c-3 2-4 6-4 10 0 3 1 4 3 4v18"/></svg></div>
+        <h3>Buffet livre</h3>
+        <p>Self-service no salão: sirva-se à vontade.</p>
+        <div class="valor"><small>por pessoa</small><b>R$ 40,00 a R$ 80,00</b></div>
+      </article>
+      <article class="card vidro rev" style="--i:1">
+        <div class="icone"><svg viewBox="0 0 48 48" fill="none" stroke="#8fdcff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="36" height="24" rx="5"/><path d="M6 22h36M16 14v-4h16v4"/></svg></div>
+        <h3>Marmitex tradicional</h3>
+        <p>Para levar e comer onde quiser.</p>
+        <div class="valor"><small>preço médio</small><b>R$ 28,50</b></div>
+      </article>
+      <article class="card vidro rev" style="--i:2">
+        <div class="icone"><svg viewBox="0 0 48 48" fill="none" stroke="#8fdcff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="14" width="36" height="24" rx="5"/><path d="M6 22h36M16 14v-4h16v4"/><path d="M24 26c-3 1-4 4-4 7 3 0 5-2 4-7zM24 26c3 1 4 4 4 7-3 0-5-2-4-7z"/></svg></div>
+        <h3>Marmitex fitness</h3>
+        <p>Versão fitness, também para levar.</p>
+        <div class="valor"><span class="consulte">Consulte as opções do dia</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 4. CARDÁPIO INTERATIVO ===== -->
+<section id="cardapio">
+  <div class="wrap">
+    <h2 class="rev">O que tem no cardápio</h2>
+    <p class="aviso rev" style="--i:1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#e3c27d" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M4.2 7l15.6 10M19.8 7L4.2 17"/><path d="M9 4l3 2 3-2M9 20l3-2 3 2"/></svg>
+      Os pratos mudam todos os dias. Consulte as opções do dia.
+    </p>
+    <div class="abas vidro rev" style="--i:2" role="tablist" id="abas" aria-label="Categorias do cardápio"></div>
+    <div class="grade" id="grade" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ===== 5. EVENTOS ===== -->
+<section id="eventos">
+  <div class="wrap">
+    <h2 class="rev">Eventos com o sabor do Pinguim</h2>
+    <p class="lead rev" style="--i:1">Leve a nossa comida para a sua comemoração.</p>
+    <div class="eventos">
+      <article class="evento vidro rev" style="--i:0">
+        <div class="icone"><svg viewBox="0 0 48 48" fill="none" stroke="#e3c27d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="26" r="9"/><circle cx="30" cy="26" r="9"/><path d="M24 10l-3 5h6z"/></svg></div>
+        <h3>Casamentos</h3>
+      </article>
+      <article class="evento vidro rev" style="--i:1">
+        <div class="icone"><svg viewBox="0 0 48 48" fill="none" stroke="#8fdcff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="24" width="32" height="16" rx="3"/><path d="M8 32h32M16 24v-6M24 24v-8M32 24v-6"/><path d="M16 14v2M24 12v2M32 14v2"/></svg></div>
+        <h3>Aniversários</h3>
+      </article>
+      <article class="evento vidro rev" style="--i:2">
+        <div class="icone"><svg viewBox="0 0 48 48" fill="none" stroke="#e3c27d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18l20-9 20 9-20 9z"/><path d="M12 22v9c0 3 5 6 12 6s12-3 12-6v-9"/><path d="M44 18v11"/></svg></div>
+        <h3>Formaturas</h3>
+      </article>
+    </div>
+    <div class="eventos-cta rev"><button class="btn btn-ouro" data-reserva data-assunto="Orçar um evento">Falar sobre o meu evento</button></div>
+  </div>
+</section>
+</main>
+
+<!-- ===== 6. RODAPÉ ===== -->
+<footer id="contatos">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a href="#inicio" class="logo">Pinguim</a></div>
+      <div>
+        <h3>Contatos</h3>
+        <ul id="contatoLista"></ul>
+        <div class="foot-btns" id="footBtns"></div>
+      </div>
+      <div>
+        <h3>Links rápidos</h3>
+        <ul>
+          <li><a href="#modalidades">Modalidades</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#eventos">Eventos</a></li>
+          <li><a href="#" data-reserva>Fazer reserva</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="direitos"><span>© <span id="ano"></span> Restaurante Pinguim. Todos os direitos reservados.</span><a href="#topo">Voltar ao topo</a></div>
+  </div>
+</footer>
+
+<!-- ===== MODAL DE RESERVA ===== -->
+<dialog id="reserva" aria-labelledby="rTitulo">
+  <form id="rForm" method="dialog">
+    <h2 id="rTitulo">Fazer reserva</h2>
+    <p class="lead" style="margin-top:8px">Conte o que você precisa e envie pelo WhatsApp.</p>
+    <label>Seu nome<input name="nome" required autocomplete="name"></label>
+    <label>Assunto
+      <select name="assunto" id="rAssunto">
+        <option>Reservar mesa no salão</option>
+        <option>Encomendar marmitex</option>
+        <option>Orçar um evento</option>
+      </select>
+    </label>
+    <label>Data desejada<input type="date" name="data" id="rData"></label>
+    <label>Mensagem (opcional)<textarea name="msg"></textarea></label>
+    <div class="acoes">
+      <button type="button" class="btn btn-gelo" id="rFechar">Cancelar</button>
+      <button type="submit" class="btn btn-ouro">Enviar</button>
+    </div>
+  </form>
+  <div class="ok" id="rOk">
+    <h2 id="rOkTitulo"></h2>
+    <p class="lead" id="rMsg" style="margin-inline:auto"></p>
+    <div class="acoes"><button class="btn btn-ouro" id="rOkFechar">Fechar</button></div>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+                                                                 </html>
