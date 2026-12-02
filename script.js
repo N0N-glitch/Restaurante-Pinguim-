@@ -24,6 +24,10 @@ const cardapio = {
 };
 
 const abas = document.getElementById('abas'), grade = document.getElementById('grade');
+/* rola só a barra de abas (na horizontal) para deixar a aba tocada no centro */
+function centralizar(b){
+  abas.scrollTo({left: b.offsetLeft - (abas.clientWidth - b.offsetWidth) / 2, behavior: 'smooth'});
+}
 function mostrar(cat){
   abas.querySelectorAll('.aba').forEach(b => b.setAttribute('aria-selected', b.dataset.cat === cat));
   grade.innerHTML = cardapio[cat].map((n,k) =>
@@ -32,14 +36,16 @@ function mostrar(cat){
 Object.keys(cardapio).forEach(cat => {
   const b = document.createElement('button');
   b.className = 'aba'; b.textContent = cat; b.dataset.cat = cat; b.setAttribute('role','tab');
-  b.onclick = () => mostrar(cat);
+  b.onclick = () => { mostrar(cat); centralizar(b); };
   abas.appendChild(b);
 });
 mostrar(Object.keys(cardapio)[0]);
 
 /* ===== NEVE ===== */
 const neve = document.getElementById('neve');
-for(let k=0;k<28;k++){
+const celular = matchMedia('(max-width:900px)').matches;
+const semMovimento = matchMedia('(prefers-reduced-motion:reduce)').matches;
+for(let k=0; k < (semMovimento ? 0 : celular ? 16 : 28); k++){
   const f = document.createElement('i');
   f.style.cssText = `left:${Math.random()*100}%;--t:${2+Math.random()*4}px;--d:${9+Math.random()*10}s;--a:-${Math.random()*14}s;--x:${(Math.random()*80-40)}px`;
   neve.appendChild(f);
@@ -79,7 +85,8 @@ if(DADOS.endereco) btns.insertAdjacentHTML('beforeend', `<a class="btn btn-gelo"
 
 /* ===== RESERVA (envia pelo WhatsApp) ===== */
 const dlg = document.getElementById('reserva'), form = document.getElementById('rForm'), ok = document.getElementById('rOk');
-document.getElementById('rData').min = new Date().toISOString().split('T')[0];
+const hoje = new Date(), dois = n => String(n).padStart(2,'0');
+document.getElementById('rData').min = `${hoje.getFullYear()}-${dois(hoje.getMonth()+1)}-${dois(hoje.getDate())}`;
 function abrir(assunto){
   form.style.display = ''; ok.classList.remove('ver');
   if(assunto) document.getElementById('rAssunto').value = assunto;
