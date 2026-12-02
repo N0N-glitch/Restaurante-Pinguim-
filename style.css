@@ -1,6 +1,7 @@
 /* Restaurante Pinguim - estilos (tema inverno premium, sem imagens) */
 /* ===== 1. VARIÁVEIS E BASE ===== */
 :root{
+  color-scheme:dark;
   --noite:#040912; --mar:#0b1730; --gelo:#8fdcff; --gelo-suave:#cfeeff;
   --ouro:#e3c27d; --ouro-escuro:#b8924a; --texto:#e8eef8; --texto-2:#9fb0cc;
   --linha:rgba(143,220,255,.16); --raio:20px;
@@ -8,7 +9,17 @@
   --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background-color:var(--noite)}
+
+/* ===== BLINDAGEM CONTRA MODO ESCURO FORÇADO =====
+   O site já é escuro por design. Estas regras mantêm as cores originais
+   (fundo azul-noite, flocos brancos, pinguim visível) mesmo quando o navegador
+   ou o sistema do celular tenta inverter as cores sozinho. */
+.fundo,.neve,.neve i,.pinguim,.pinguim svg,.logo svg{
+  forced-color-adjust:none;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;
+  color-scheme:dark
+}
 body{font-family:var(--sans);background:var(--noite);color:var(--texto);line-height:1.65;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
@@ -88,7 +99,7 @@ nav a:hover::after,nav a.ativo::after{transform:scaleX(1)}
 @keyframes entra{from{opacity:0;transform:translateY(40px) scale(.94)}to{opacity:1;transform:none}}
 @keyframes flutua{50%{transform:translateY(-12px)}}
 .neve{position:absolute;inset:0;pointer-events:none}
-.neve i{position:absolute;top:-10px;width:var(--t);height:var(--t);border-radius:50%;background:#fff;opacity:.55;box-shadow:0 0 6px rgba(255,255,255,.7);animation:cai var(--d) linear infinite;animation-delay:var(--a)}
+.neve i{position:absolute;top:-10px;width:var(--t);height:var(--t);border-radius:50%;background-color:#fff;opacity:.55;box-shadow:0 0 6px rgba(255,255,255,.7);animation:cai var(--d) linear infinite;animation-delay:var(--a)}
 @keyframes cai{to{transform:translate(var(--x),110vh)}}
 
 /* ===== 5. MODALIDADES E PREÇOS ===== */
